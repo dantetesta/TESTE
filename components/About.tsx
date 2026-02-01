@@ -7,7 +7,7 @@ const About: React.FC = () => {
         <div className="flex flex-col lg:flex-row items-center gap-16">
           
           <div className="w-full lg:w-1/2 relative order-2 lg:order-1">
-            <div className="absolute inset-0 bg-emerald-500 transform translate-x-3 translate-y-3 rounded-2xl"></div>
+            <div className="absolute inset-0 bg-pink-500 transform translate-x-3 translate-y-3 rounded-2xl"></div>
             <img 
               src="https://picsum.photos/600/800" 
               alt="Dr. Dante Testa" 
@@ -17,7 +17,7 @@ const About: React.FC = () => {
 
           <div className="w-full lg:w-1/2 order-1 lg:order-2">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Conheça o Dr. Dante Testa</h2>
-            <p className="text-emerald-400 text-lg font-medium mb-6">"Dedicação total à saúde de quem sempre está ao seu lado."</p>
+            <p className="text-pink-400 text-lg font-medium mb-6">"Dedicação total à saúde de quem sempre está ao seu lado."</p>
             
             <div className="space-y-6 text-slate-300">
               <p>

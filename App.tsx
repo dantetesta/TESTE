@@ -8,7 +8,7 @@ import Footer from './components/Footer';
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen bg-slate-900 text-slate-200 font-sans selection:bg-emerald-500 selection:text-white">
+    <div className="min-h-screen bg-slate-900 text-slate-200 font-sans selection:bg-pink-500 selection:text-white">
       <Navbar />
       <main>
         <Hero />

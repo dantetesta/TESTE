@@ -15,11 +15,11 @@ const Navbar: React.FC = () => {
   }, []);
 
   return (
-    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-slate-900/95 backdrop-blur-sm shadow-lg border-b border-emerald-900/50' : 'bg-transparent'}`}>
+    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-slate-900/95 backdrop-blur-sm shadow-lg border-b border-pink-900/50' : 'bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center gap-2">
-            <div className="bg-vet-green p-1.5 rounded-lg">
+            <div className="bg-vet-pink p-1.5 rounded-lg">
               <PawPrint className="h-6 w-6 text-slate-900" />
             </div>
             <span className="font-bold text-xl tracking-wide text-white">Dr. Dante Testa</span>
@@ -31,7 +31,7 @@ const Navbar: React.FC = () => {
                 <a
                   key={link.name}
                   href={link.href}
-                  className="hover:text-vet-green transition-colors px-3 py-2 rounded-md text-sm font-medium"
+                  className="hover:text-vet-pink transition-colors px-3 py-2 rounded-md text-sm font-medium"
                 >
                   {link.name}
                 </a>
@@ -42,7 +42,7 @@ const Navbar: React.FC = () => {
           <div className="-mr-2 flex md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-emerald-900/50 focus:outline-none"
+              className="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-pink-900/50 focus:outline-none"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -52,14 +52,14 @@ const Navbar: React.FC = () => {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="md:hidden bg-slate-900 border-b border-emerald-900/50">
+        <div className="md:hidden bg-slate-900 border-b border-pink-900/50">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="hover:text-vet-green block px-3 py-2 rounded-md text-base font-medium"
+                className="hover:text-vet-pink block px-3 py-2 rounded-md text-base font-medium"
               >
                 {link.name}
               </a>

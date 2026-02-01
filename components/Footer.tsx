@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           
           <div className="flex items-center gap-2">
-            <PawPrint className="h-6 w-6 text-emerald-600" />
+            <PawPrint className="h-6 w-6 text-pink-600" />
             <span className="text-xl font-bold text-slate-200">Dr. Dante Testa</span>
           </div>
 
@@ -17,10 +17,10 @@ const Footer: React.FC = () => {
           </div>
 
           <div className="flex gap-4">
-            <a href="#" className="p-2 bg-slate-900 rounded-full text-slate-400 hover:text-emerald-500 transition-colors">
+            <a href="#" className="p-2 bg-slate-900 rounded-full text-slate-400 hover:text-pink-500 transition-colors">
               <Instagram className="h-5 w-5" />
             </a>
-            <a href="#" className="p-2 bg-slate-900 rounded-full text-slate-400 hover:text-emerald-500 transition-colors">
+            <a href="#" className="p-2 bg-slate-900 rounded-full text-slate-400 hover:text-pink-500 transition-colors">
               <Facebook className="h-5 w-5" />
             </a>
           </div>
